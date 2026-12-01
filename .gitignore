@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# ChromaDB local database
+chroma_db/
+
+# Environment variables
+.env
